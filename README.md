@@ -85,6 +85,22 @@ for scored in detector.score(lines):
 - [ ] JSON/OTLP output for dashboards
 - [ ] Per-source baselines
 
+## Why this exists
+
+Full SIEMs are overkill (and over budget) for many small sites I have
+supported: a handful of servers where you mostly need to know *when error
+rates start climbing*. I kept writing the same streaming detector by hand, so
+I turned it into a tool: parse what you already log, watch the rates, and get
+an alert before the pager does.
+
+## About
+
+Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
+years in critical systems.
+
+- Blog: https://falifuentes.com
+- LinkedIn: https://linkedin.com/in/rafaelfuente
+
 ## License
 
 MIT
