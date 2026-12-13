@@ -93,6 +93,18 @@ rates start climbing*. I kept writing the same streaming detector by hand, so
 I turned it into a tool: parse what you already log, watch the rates, and get
 an alert before the pager does.
 
+## Installation
+
+```bash
+pip install logsentinel
+```
+
+Then watch a log file:
+
+```bash
+logsentinel watch /var/log/app.log
+```
+
 ## About
 
 Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
