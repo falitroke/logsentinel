@@ -1,8 +1,8 @@
 # LogSentinel
 
 [![CI](https://github.com/falitroke/logsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/falitroke/logsentinel/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/logsentinel)](https://pypi.org/project/logsentinel/)
-[![Downloads](https://img.shields.io/pypi/dm/logsentinel)](https://pypi.org/project/logsentinel/)
+[![PyPI](https://img.shields.io/pypi/v/falit-logsentinel)](https://pypi.org/project/falit-logsentinel/)
+[![Downloads](https://img.shields.io/pypi/dm/falit-logsentinel)](https://pypi.org/project/falit-logsentinel/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Unsupervised anomaly detection for server logs — parse, vectorize, score.**
@@ -41,7 +41,7 @@ and only genuinely novel shapes stand out.
 ## Install
 
 ```bash
-pip install logsentinel
+pip install falit-logsentinel
 ```
 
 Zero runtime dependencies.
@@ -101,7 +101,7 @@ an alert before the pager does.
 ## Installation
 
 ```bash
-pip install logsentinel
+pip install falit-logsentinel
 ```
 
 Then watch a log file:
