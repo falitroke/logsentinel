@@ -1,5 +1,10 @@
 # LogSentinel
 
+[![CI](https://github.com/falitroke/logsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/falitroke/logsentinel/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/logsentinel)](https://pypi.org/project/logsentinel/)
+[![Downloads](https://img.shields.io/pypi/dm/logsentinel)](https://pypi.org/project/logsentinel/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Unsupervised anomaly detection for server logs — parse, vectorize, score.**
 
 LogSentinel reads ordinary server logs (apache, syslog, plain ISO timestamps)
